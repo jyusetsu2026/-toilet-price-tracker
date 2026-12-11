@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026年12月10日 23:53 (JST)",
+  "generated_at": "2026年12月12日 00:53 (JST)",
   "results": [
     {
       "id": "zj1-cs348b-ces9151",
@@ -49,17 +49,17 @@
           "url": "https://store.shopping.yahoo.co.jp/clover5678/toto260819-000-000003-z-nw1.html"
         },
         {
-          "store": "クラシール（Yahoo!）",
-          "price": 66470,
-          "url": "https://store.shopping.yahoo.co.jp/craseal/jko-ces9151p-nw1.html"
+          "store": "リフォームの生活堂（Yahoo!）",
+          "price": 65705,
+          "url": "https://store.shopping.yahoo.co.jp/seikatsudo/ces9161-nw1.html"
         },
         {
-          "store": "リフォームの生活堂（Yahoo!）",
-          "price": 66194,
-          "url": "https://store.shopping.yahoo.co.jp/seikatsudo/ces9161-nw1.html"
+          "store": "家電と住宅設備のジュプロ（Yahoo!）",
+          "price": 65705,
+          "url": "https://store.shopping.yahoo.co.jp/y-jyupro/ces9161-nw1.html"
         }
       ],
-      "store_count": 16
+      "store_count": 15
     },
     {
       "id": "zj1-cs348b-ces9150",
@@ -87,12 +87,17 @@
           "url": "https://store.shopping.yahoo.co.jp/clover5678/toto260819-000-000004-z-nw1.html"
         },
         {
-          "store": "家電と住宅設備の取替ドットコム（Yahoo!）",
-          "price": 67667,
-          "url": "https://store.shopping.yahoo.co.jp/torikae-com/ces9160p-nw1.html"
+          "store": "家電と住宅設備のジュプロ（Yahoo!）",
+          "price": 67692,
+          "url": "https://store.shopping.yahoo.co.jp/y-jyupro/ces9160p-nw1.html"
         }
       ],
       "expensive_top5": [
+        {
+          "store": "家電と住設のイークローバー2号店（Yahoo!）",
+          "price": 73450,
+          "url": "https://store.shopping.yahoo.co.jp/clover-9608/toto260819-000-000004-z-nw1.html"
+        },
         {
           "store": "住設と電材の洛電マート plus（Yahoo!）",
           "price": 69700,
@@ -104,22 +109,17 @@
           "url": "https://store.shopping.yahoo.co.jp/rakudenmart/ces9160-nw1.html"
         },
         {
-          "store": "リフォームの生活堂（Yahoo!）",
-          "price": 67716,
-          "url": "https://store.shopping.yahoo.co.jp/seikatsudo/ces9160p-nw1.html"
-        },
-        {
-          "store": "家電と住宅設備の取替ドットコム（Yahoo!）",
-          "price": 67667,
-          "url": "https://store.shopping.yahoo.co.jp/torikae-com/ces9160p-nw1.html"
-        },
-        {
           "store": "家電と住宅設備のジュプロ（Yahoo!）",
-          "price": 67667,
+          "price": 67692,
           "url": "https://store.shopping.yahoo.co.jp/y-jyupro/ces9160p-nw1.html"
+        },
+        {
+          "store": "リフォームの生活堂（Yahoo!）",
+          "price": 67692,
+          "url": "https://store.shopping.yahoo.co.jp/seikatsudo/ces9160p-nw1.html"
         }
       ],
-      "store_count": 9
+      "store_count": 10
     },
     {
       "id": "zr1-cs354bm-ces9155m",
@@ -142,14 +142,14 @@
           "url": "https://store.shopping.yahoo.co.jp/cherry-karen/298.html"
         },
         {
-          "store": "e-キッチンマテリアル（Yahoo!）",
-          "price": 67708,
-          "url": "https://store.shopping.yahoo.co.jp/e-kitchenmaterial/ces9155m-nw1.html"
-        },
-        {
           "store": "コンパネ屋 Yahoo!ショップ（Yahoo!）",
           "price": 67708,
           "url": "https://store.shopping.yahoo.co.jp/conpaneya/ces9155m-nw1.html"
+        },
+        {
+          "store": "e-キッチンマテリアル（Yahoo!）",
+          "price": 67708,
+          "url": "https://store.shopping.yahoo.co.jp/e-kitchenmaterial/ces9155m-nw1.html"
         }
       ],
       "expensive_top5": [
@@ -192,14 +192,14 @@
           "url": "https://store.shopping.yahoo.co.jp/seikatsudo/ces9154m-nw1.html"
         },
         {
-          "store": "家電と住宅設備のジュプロ（Yahoo!）",
-          "price": 71800,
-          "url": "https://store.shopping.yahoo.co.jp/y-jyupro/ces9154m-nw1.html"
-        },
-        {
           "store": "家電と住宅設備の取替ドットコム（Yahoo!）",
           "price": 71800,
           "url": "https://store.shopping.yahoo.co.jp/torikae-com/ces9154m-nw1.html"
+        },
+        {
+          "store": "家電と住宅設備のジュプロ（Yahoo!）",
+          "price": 71800,
+          "url": "https://store.shopping.yahoo.co.jp/y-jyupro/ces9154m-nw1.html"
         },
         {
           "store": "クラシール（Yahoo!）",
@@ -234,12 +234,12 @@
           "url": "https://store.shopping.yahoo.co.jp/clover8888/toto260918-009-000136-q.html"
         },
         {
-          "store": "祐翔商店（Yahoo!）",
-          "price": 81500,
-          "url": "https://store.shopping.yahoo.co.jp/yuusyoustore/toto-zr1-ces9154m.html"
+          "store": "萬屋ヤフー店（Yahoo!）",
+          "price": 82400,
+          "url": "https://store.shopping.yahoo.co.jp/yorozuyaa/yorozu-k1175.html"
         }
       ],
-      "store_count": 12
+      "store_count": 13
     },
     {
       "id": "qr-cs232b-sh233ba",
@@ -252,14 +252,14 @@
           "url": "https://store.shopping.yahoo.co.jp/suisuimart/sh233ba.html"
         },
         {
-          "store": "住設オンデマンド（Yahoo!）",
-          "price": 39896,
-          "url": "https://store.shopping.yahoo.co.jp/juuon/cfs367b-sc1.html"
-        },
-        {
           "store": "malukoh shopping（Yahoo!）",
           "price": 44869,
           "url": "https://store.shopping.yahoo.co.jp/malukoh/cs232b-sh233ba--nw1.html"
+        },
+        {
+          "store": "住設オンデマンド（Yahoo!）",
+          "price": 45900,
+          "url": "https://store.shopping.yahoo.co.jp/juuon/cfs367b-sc1.html"
         },
         {
           "store": "住宅設備機器の小松屋 Yahoo!店（Yahoo!）",
@@ -295,7 +295,7 @@
         },
         {
           "store": "リフォームの生活堂（Yahoo!）",
-          "price": 52227,
+          "price": 52144,
           "url": "https://store.shopping.yahoo.co.jp/seikatsudo/cs232b--sh233ba-nw1.html"
         }
       ],
@@ -312,9 +312,14 @@
           "url": "https://store.shopping.yahoo.co.jp/suisuimart/sh232ba.html"
         },
         {
-          "store": "住設オンデマンド（Yahoo!）",
-          "price": 38770,
-          "url": "https://store.shopping.yahoo.co.jp/juuon/cfs366b-sc1.html"
+          "store": "設備TOWN（Yahoo!）",
+          "price": 41982,
+          "url": "https://store.shopping.yahoo.co.jp/setsubitown-store/cs232b--sh232ba-nw1.html"
+        },
+        {
+          "store": "yoohooヤフー店（Yahoo!）",
+          "price": 41982,
+          "url": "https://store.shopping.yahoo.co.jp/yoohoo-store/cs232b--sh232ba-nw1.html"
         },
         {
           "store": "あいあいショップさくら（Yahoo!）",
@@ -325,28 +330,23 @@
           "store": "家電と住設のイークローバー（Yahoo!）",
           "price": 41994,
           "url": "https://store.shopping.yahoo.co.jp/clover8888/toto20190121-029-z-kt.html"
-        },
-        {
-          "store": "yoohooヤフー店（Yahoo!）",
-          "price": 42067,
-          "url": "https://store.shopping.yahoo.co.jp/yoohoo-store/cs232b-sh232ba-sc1.html"
         }
       ],
       "expensive_top5": [
         {
           "store": "リフォームの生活堂（Yahoo!）",
-          "price": 48833,
+          "price": 48722,
           "url": "https://store.shopping.yahoo.co.jp/seikatsudo/cs232b--sh232ba-nw1.html"
         },
         {
-          "store": "家電と住宅設備の取替ドットコム（Yahoo!）",
-          "price": 48723,
-          "url": "https://store.shopping.yahoo.co.jp/torikae-com/cs232b--sh232ba-nw1.html"
+          "store": "家電と住宅設備のジュプロ（Yahoo!）",
+          "price": 48722,
+          "url": "https://store.shopping.yahoo.co.jp/y-jyupro/cs232b--sh232ba-nw1.html"
         },
         {
-          "store": "家電と住宅設備のジュプロ（Yahoo!）",
-          "price": 48723,
-          "url": "https://store.shopping.yahoo.co.jp/y-jyupro/cs232b--sh232ba-nw1.html"
+          "store": "家電と住宅設備の取替ドットコム（Yahoo!）",
+          "price": 48722,
+          "url": "https://store.shopping.yahoo.co.jp/torikae-com/cs232b--sh232ba-nw1.html"
         },
         {
           "store": "家電と住設のイークローバー2号店（Yahoo!）",
@@ -354,9 +354,9 @@
           "url": "https://store.shopping.yahoo.co.jp/clover-9608/toto20190121-029-z-kt.html"
         },
         {
-          "store": "coordiroom ヤフー店（Yahoo!）",
+          "store": "まいどDIY（Yahoo!）",
           "price": 45654,
-          "url": "https://store.shopping.yahoo.co.jp/coordiroom/cs232b-sh232ba-sc1.html"
+          "url": "https://store.shopping.yahoo.co.jp/maido-diy-reform/cs232b-sh232ba-sc1.html"
         }
       ],
       "store_count": 14
@@ -378,17 +378,17 @@
         },
         {
           "store": "リフォームの生活堂（Yahoo!）",
-          "price": 53206,
+          "price": 53286,
           "url": "https://store.shopping.yahoo.co.jp/seikatsudo/cs232bp--sh233ba-nw1.html"
         },
         {
           "store": "家電と住宅設備のジュプロ（Yahoo!）",
-          "price": 53272,
+          "price": 53286,
           "url": "https://store.shopping.yahoo.co.jp/y-jyupro/cs232bp--sh233ba-nw1.html"
         },
         {
           "store": "家電と住宅設備の取替ドットコム（Yahoo!）",
-          "price": 53272,
+          "price": 53286,
           "url": "https://store.shopping.yahoo.co.jp/torikae-com/cs232bp--sh233ba-nw1.html"
         }
       ],
@@ -419,7 +419,7 @@
           "url": "https://store.shopping.yahoo.co.jp/jusetsuhills/cs230bp-sh231ba.html"
         }
       ],
-      "store_count": 16
+      "store_count": 15
     },
     {
       "id": "qr-cs232bm-sh233ba",
@@ -447,21 +447,21 @@
           "url": "https://store.shopping.yahoo.co.jp/clover5678/toto20190121-060-z-kt.html"
         },
         {
-          "store": "coordiroom ヤフー店（Yahoo!）",
+          "store": "まいどDIY（Yahoo!）",
           "price": 52958,
-          "url": "https://store.shopping.yahoo.co.jp/coordiroom/cs232bm-sh233ba-sc1.html"
+          "url": "https://store.shopping.yahoo.co.jp/maido-diy-reform/cs232bm-sh233ba-sc1.html"
         }
       ],
       "expensive_top5": [
         {
+          "store": "住設倶楽部（Yahoo!）",
+          "price": 80621,
+          "url": "https://store.shopping.yahoo.co.jp/jyu-setsu/qrm3-nb.html"
+        },
+        {
           "store": "生活雑貨 yutorito（Yahoo!）",
           "price": 78133,
           "url": "https://store.shopping.yahoo.co.jp/yutorito/4002573.html"
-        },
-        {
-          "store": "住設コロシアム（Yahoo!）",
-          "price": 71500,
-          "url": "https://store.shopping.yahoo.co.jp/colo0703/cs232bmnw1-sh233banw1.html"
         },
         {
           "store": "設備プラザ 2号店（Yahoo!）",
@@ -487,14 +487,14 @@
       "query": "LIXIL BC-Z30S DT-Z380 トイレ",
       "cheapest_top5": [
         {
-          "store": "家電と住設のイークローバー（Yahoo!）",
-          "price": 41425,
-          "url": "https://store.shopping.yahoo.co.jp/clover8888/inax220315-008-000023-q.html"
-        },
-        {
           "store": "あいあいショップさくら（Yahoo!）",
           "price": 41425,
           "url": "https://store.shopping.yahoo.co.jp/iisakura39/inax220315-008-000023-q.html"
+        },
+        {
+          "store": "家電と住設のイークローバー（Yahoo!）",
+          "price": 41425,
+          "url": "https://store.shopping.yahoo.co.jp/clover8888/inax220315-008-000023-q.html"
         },
         {
           "store": "ハイカラン屋（Yahoo!）",
@@ -526,17 +526,17 @@
         {
           "store": "家電と住設のイークローバー スグクル3号店（Yahoo!）",
           "price": 42254,
-          "url": "https://store.shopping.yahoo.co.jp/clover5678/inax220315-008-000023-q-bw1-kt.html"
-        },
-        {
-          "store": "家電と住設のイークローバー（Yahoo!）",
-          "price": 41425,
-          "url": "https://store.shopping.yahoo.co.jp/clover8888/inax220315-008-000023-q.html"
+          "url": "https://store.shopping.yahoo.co.jp/clover5678/inax220315-008-000023-q-bn8-kt.html"
         },
         {
           "store": "あいあいショップさくら（Yahoo!）",
           "price": 41425,
           "url": "https://store.shopping.yahoo.co.jp/iisakura39/inax220315-008-000023-q.html"
+        },
+        {
+          "store": "家電と住設のイークローバー（Yahoo!）",
+          "price": 41425,
+          "url": "https://store.shopping.yahoo.co.jp/clover8888/inax220315-008-000023-q.html"
         }
       ],
       "store_count": 8
@@ -554,7 +554,7 @@
         {
           "store": "家電と住設のイークローバー（Yahoo!）",
           "price": 44725,
-          "url": "https://store.shopping.yahoo.co.jp/clover8888/inax220315-008-000019-q-bn8-tori.html"
+          "url": "https://store.shopping.yahoo.co.jp/clover8888/inax220315-008-000019-q-bw1-tori.html"
         },
         {
           "store": "クラシール（Yahoo!）",
@@ -575,23 +575,23 @@
       "expensive_top5": [
         {
           "store": "リフォームの生活堂（Yahoo!）",
-          "price": 50955,
+          "price": 50982,
           "url": "https://store.shopping.yahoo.co.jp/seikatsudo/ybc-z30s--ydt-z380-bw1.html"
         },
         {
           "store": "家電と住宅設備のジュプロ（Yahoo!）",
-          "price": 50955,
+          "price": 50982,
           "url": "https://store.shopping.yahoo.co.jp/y-jyupro/ybc-z30s--ydt-z380-bw1.html"
         },
         {
           "store": "家電と住宅設備の取替ドットコム（Yahoo!）",
-          "price": 50955,
+          "price": 50982,
           "url": "https://store.shopping.yahoo.co.jp/torikae-com/ybc-z30s--ydt-z380-bw1.html"
         },
         {
           "store": "家電と住設のイークローバー2号店（Yahoo!）",
           "price": 50539,
-          "url": "https://store.shopping.yahoo.co.jp/clover-9608/inax220315-008-000019-q-bn8-tori.html"
+          "url": "https://store.shopping.yahoo.co.jp/clover-9608/inax220315-008-000019-q-bw1-tori.html"
         },
         {
           "store": "住設ショッピング（Yahoo!）",
@@ -619,7 +619,7 @@
         {
           "store": "家電と住設のイークローバー（Yahoo!）",
           "price": 44305,
-          "url": "https://store.shopping.yahoo.co.jp/clover8888/inax220315-008-000039-q-bw1-kt.html"
+          "url": "https://store.shopping.yahoo.co.jp/clover8888/inax220315-008-000039-q-bn8-kt.html"
         },
         {
           "store": "あいあいショップさくら（Yahoo!）",
@@ -634,19 +634,19 @@
       ],
       "expensive_top5": [
         {
-          "store": "住宅設備SHOP（Yahoo!）",
-          "price": 46250,
-          "url": "https://store.shopping.yahoo.co.jp/jyutakuss/bc-z30h-dt-z380h-bw1.html"
-        },
-        {
           "store": "みずらいふ（Yahoo!）",
-          "price": 45820,
-          "url": "https://store.shopping.yahoo.co.jp/all-kakudai/inax-bc-z30h-dt-z380h-bw1.html"
+          "price": 46746,
+          "url": "https://store.shopping.yahoo.co.jp/all-kakudai/inax-bc-z30h-dt-z380h-bn8.html"
         },
         {
           "store": "ハイカラン屋（Yahoo!）",
-          "price": 45820,
+          "price": 46746,
           "url": "https://store.shopping.yahoo.co.jp/water-space/inax-bc-z30h-dt-z380h-bw1.html"
+        },
+        {
+          "store": "住宅設備SHOP（Yahoo!）",
+          "price": 46250,
+          "url": "https://store.shopping.yahoo.co.jp/jyutakuss/bc-z30h-dt-z380h-bw1.html"
         },
         {
           "store": "家電と住設のイークローバー スグクル3号店（Yahoo!）",
@@ -696,7 +696,7 @@
         {
           "store": "みずらいふ（Yahoo!）",
           "price": 55627,
-          "url": "https://store.shopping.yahoo.co.jp/all-kakudai/inax-bc-z30p-dt-z380-bw1.html"
+          "url": "https://store.shopping.yahoo.co.jp/all-kakudai/inax-bc-z30p-dt-z380-bn8.html"
         },
         {
           "store": "住設ショッピング（Yahoo!）",
@@ -706,7 +706,7 @@
         {
           "store": "ハイカラン屋（Yahoo!）",
           "price": 55627,
-          "url": "https://store.shopping.yahoo.co.jp/water-space/inax-bc-z30p-dt-z380-bn8.html"
+          "url": "https://store.shopping.yahoo.co.jp/water-space/inax-bc-z30p-dt-z380-bw1.html"
         },
         {
           "store": "住設ドットコム ヤフー店（Yahoo!）",
@@ -727,14 +727,14 @@
       "query": "LIXIL BC-Z30PM DT-Z380PM トイレ",
       "cheapest_top5": [
         {
-          "store": "あいあいショップさくら（Yahoo!）",
-          "price": 45000,
-          "url": "https://store.shopping.yahoo.co.jp/iisakura39/inax220315-008-000066-q.html"
-        },
-        {
           "store": "家電と住設のイークローバー（Yahoo!）",
           "price": 45000,
           "url": "https://store.shopping.yahoo.co.jp/clover8888/inax220315-008-000066-q.html"
+        },
+        {
+          "store": "あいあいショップさくら（Yahoo!）",
+          "price": 45000,
+          "url": "https://store.shopping.yahoo.co.jp/iisakura39/inax220315-008-000066-q.html"
         },
         {
           "store": "malukoh shopping（Yahoo!）",
@@ -747,9 +747,9 @@
           "url": "https://store.shopping.yahoo.co.jp/seikatsudo/bc-z30pm--dt-z380pm-bw1.html"
         },
         {
-          "store": "家電と住宅設備の取替ドットコム（Yahoo!）",
+          "store": "家電と住宅設備のジュプロ（Yahoo!）",
           "price": 48381,
-          "url": "https://store.shopping.yahoo.co.jp/torikae-com/bc-z30pm--dt-z380pm-bw1.html"
+          "url": "https://store.shopping.yahoo.co.jp/y-jyupro/bc-z30pm--dt-z380pm-bw1.html"
         }
       ],
       "expensive_top5": [
